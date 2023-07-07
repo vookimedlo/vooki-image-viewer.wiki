@@ -1,7 +1,7 @@
-All operations have assigned shortcuts and all of them can be user re-assigned except the one which is used for Preferences on macOS.
+All operations have assigned shortcuts and all of them can be user re-assigned except the one which is used for Preferences on macos.
 
 
-| MacOS            | Windows                     | GNU/Linux                   | OPERATION                                |
+| macos            | Windows                     | GNU/Linux                   | OPERATION                                |
 |------------------|-----------------------------|-----------------------------|------------------------------------------|
 | ﻿<kbd>﻿⌥c</kbd>  | <kbd>ALT</kbd>+<kbd>c</kbd> | <kbd>ALT</kbd>+<kbd>c</kbd> | Clear recent file                        |
 | ﻿<kbd>﻿q</kbd>   | <kbd>q</kbd>                | <kbd>q</kbd>                | Quit application                         |
@@ -24,6 +24,7 @@ All operations have assigned shortcuts and all of them can be user re-assigned e
 | ﻿<kbd>﻿s</kbd>   | <kbd>s</kbd>                | <kbd>s</kbd>                | Toggle statusbar                         |
 | ﻿<kbd>﻿n</kbd>   | <kbd>n</kbd>                | <kbd>n</kbd>                | Toggle filesystem navigation             |
 | ﻿<kbd>﻿t</kbd>   | <kbd>t</kbd>                | <kbd>t</kbd>                | Toggle toolbar                           |
+| ﻿<kbd>﻿e</kbd>   | <kbd>e</kbd>                | <kbd>e</kbd>                | Toggle metadata information              |
 | ﻿<kbd>﻿F1</kbd>  | <kbd>F1</kbd>               | <kbd>F1</kbd>               | About application                        |
 | ﻿none            | none                        | none                        | About components                         |
 | ﻿none            | none                        | none                        | About Qt                                 |

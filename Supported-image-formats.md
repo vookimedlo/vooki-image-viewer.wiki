@@ -35,6 +35,6 @@ Supported image formats cover the very common formats as well as the rare ones. 
 | RW2                       | Panasonic RAW Image File [Inner thumbnail only]  |
 | SRW                       | Samsung RAW Image File [Inner thumbnail only]    |
 | X3F                       | SIGMA X3F Camera RAW File [Inner thumbnail only] |
-| [macOS/Windows only] HEIC | High-Efficiency Image File Format                |
+| [macos/Windows only] HEIC | High-Efficiency Image File Format                |
 
 [1]: https://en.wikipedia.org/wiki/Demosaicing

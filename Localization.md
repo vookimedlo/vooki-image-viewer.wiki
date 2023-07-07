@@ -22,7 +22,7 @@ Currently, these languages are predefined:
 | fr       | Français              | French             | NO                           |
 | hr       | Hrvatski              | Croatian           | NO                           |
 | hu       | Magyar                | Hungarian          | NO                           |
-| ja       | 日本語                | Japanese           | NO                           |
+| ja       | 日本語                 | Japanese           | NO                           |
 | nl       | Nederlands            | Dutch              | NO                           |
 | ro       | Română                | Romanian           | NO                           |
 | ru       | Русский               | Russian            | NO                           |
@@ -32,7 +32,7 @@ Currently, these languages are predefined:
 | tr       | Türkçe                | Turkish            | NO                           |
 | uk       | Українська            | Ukrainian          | NO                           |
 | vi       | Tiếng Việt            | Vietnamese         | NO                           |
-| zh_CN    | 简体中文              | Simplified Chinese | NO                           |
+| zh_CN    | 简体中文               | Simplified Chinese | NO                           |
 
 If you are interested to add any new language or territorial localization (e.g. fr_CA) just open an [issue][4] with your request. 
 
